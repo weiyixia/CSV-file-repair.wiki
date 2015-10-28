@@ -8,3 +8,8 @@ I propose adding a learning component that would implement approaches found in s
 * Appropriate structures of any character delimited file
 * Broken records and group them by the "type of damage"
 * Appropriate strategy for records that have been flagged as broken
+
+**Getting Started**
+* clone this repository
+`git clone https://github.com/weiyixia/CSV-file-repair`
+* Install dependencies numpy or run sh required.sh
