@@ -9,6 +9,10 @@ I propose adding a learning component that would implement approaches found in s
 * Broken records and group them by the "type of damage"
 * Appropriate strategy for records that have been flagged as broken
 
+CAVEAT:
+* The proposed solution is a probablistic approach this means there will be errors in assessment and marginal cases might not be accounted for. 
+* The fundamental tradeoff here is quickly repair files, that being said it does NOT perform an exhaustive assessment of the file
+
 **Getting Started**
 * clone this repository
 `git clone https://github.com/weiyixia/CSV-file-repair`
