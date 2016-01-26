@@ -1,5 +1,6 @@
 # **Introduction**
-Anyone that is in the "Big data" arena understands the issues around having a character delimited file that are structurally inconsistent due to unexpected delimiters and/or new lines. As such this sometimes results in data loss and data loader will reject such files. Development teams will be tasked to write a custom parser to handle the issue, the only problem is that such parsers are not extensible.
+"Big data" occasionally involves handling character delimited files that are structurally inconsistent due to unexpected delimiters and/or new lines. This sometimes results in data loss and data loaders occasionally fail and do NOT load at all: nzloader (Netezza IBM) can load provided a certain number of errors before it rollsback. PostgreSQL loader will only load if the file is entirely well structured ... 
+Development teams will be tasked to write repair utilities to address the issue. The only problem is such utilities are tailored to the problem at hand and do not generalize. We have written a general pupose repair utility based on machine-learning constructs.
 
 **Proposed Solution: Learning Component**
 
